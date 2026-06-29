@@ -1,0 +1,27 @@
+# IMPORTANT:
+# RDKit wheels are commonly built against NumPy 1.x ABI.
+# Pin NumPy <2 to avoid "_ARRAY_API not found" crashes.
+numpy>=1.26,<2
+pandas>=2.2
+pyyaml>=6.0
+tqdm>=4.66
+matplotlib>=3.8
+seaborn>=0.13
+# Parquet export engine for pandas
+pyarrow>=15.0.0
+# Fix tqdm notebook progress integration warning
+ipywidgets>=8.1
+jupyterlab_widgets>=3.0
+# 3D visualization in Jupyter (used by 02_validate_redocking.ipynb)
+py3Dmol>=2.4.2
+# RDKit wheels: use the modern PyPI package name `rdkit`
+# (the older `rdkit-pypi` name has limited versions).
+rdkit>=2025.9.4
+prolif>=2.0
+
+# Optional (recommended if you use Meeko scripts from Python)
+meeko>=0.5.0
+
+# Meeko imports gemmi in newer versions
+gemmi>=0.6.6
+
